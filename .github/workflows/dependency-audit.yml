@@ -27,5 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6.8.0
+      - name: Install system libraries needed to resolve python-rtmidi
+        run: sudo apt-get update && sudo apt-get install -y libasound2-dev libjack-dev
       - name: pip-audit requirements.txt (/)
         run: uvx pip-audit==2.10.1 -r requirements.txt
