@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326">
+<rect width="960" height="326" rx="18" fill="#101619"/>
+<g font-family="Arial,sans-serif">
+<text x="34" y="49" font-size="29" font-weight="600" fill="#f5f6ed">DEMO PATCH   /   More space</text>
+<text x="684" y="46" font-size="19" font-weight="600" fill="#ffb155">PROPOSAL ONLY</text>
+<text x="34" y="94" font-size="16" font-weight="600" fill="#a8b8bd">PARAMETER</text>
+<text x="345" y="94" font-size="16" font-weight="600" fill="#a8b8bd">CURRENT</text>
+<text x="660" y="94" font-size="16" font-weight="600" fill="#a8b8bd">TARGET</text>
+<text x="830" y="94" font-size="16" font-weight="600" fill="#a8b8bd">DELTA</text>
+<text x="34" y="133" font-size="20" font-weight="600" fill="#f5f6ed">Delay 1   /   Level</text>
+<text x="368" y="133" font-size="20" font-weight="600" fill="#f5f6ed">30</text>
+<text x="678" y="133" font-size="23" font-weight="600" fill="#ffb155">40</text>
+<text x="838" y="133" font-size="21" font-weight="600" fill="#ffb155">+10</text>
+<path d="M455 126h161" stroke="#3e5056" stroke-width="6" stroke-linecap="round"/>
+<path d="M533.0 126h26.0" stroke="#ffb155" stroke-width="7" stroke-linecap="round"/>
+<circle cx="533.0" cy="126" r="6" fill="#f5f6ed"/>
+<circle cx="559.0" cy="126" r="6" fill="#ffb155"/>
+<text x="34" y="174" font-size="20" font-weight="600" fill="#f5f6ed">Delay 1   /   Feedback</text>
+<text x="368" y="174" font-size="20" font-weight="600" fill="#f5f6ed">32</text>
+<text x="678" y="174" font-size="23" font-weight="600" fill="#ffb155">39</text>
+<text x="838" y="174" font-size="21" font-weight="600" fill="#ffb155">+7</text>
+<path d="M455 167h161" stroke="#3e5056" stroke-width="6" stroke-linecap="round"/>
+<path d="M538.2 167h18.2" stroke="#ffb155" stroke-width="7" stroke-linecap="round"/>
+<circle cx="538.2" cy="167" r="6" fill="#f5f6ed"/>
+<circle cx="556.4" cy="167" r="6" fill="#ffb155"/>
+<text x="34" y="215" font-size="20" font-weight="600" fill="#f5f6ed">Amp A   /   Gain</text>
+<text x="368" y="215" font-size="20" font-weight="600" fill="#f5f6ed">57</text>
+<text x="678" y="215" font-size="23" font-weight="600" fill="#ffb155">52</text>
+<text x="838" y="215" font-size="21" font-weight="600" fill="#ffb155">-5</text>
+<path d="M455 208h161" stroke="#3e5056" stroke-width="6" stroke-linecap="round"/>
+<path d="M590.2 208h13.0" stroke="#ffb155" stroke-width="7" stroke-linecap="round"/>
+<circle cx="603.2" cy="208" r="6" fill="#f5f6ed"/>
+<circle cx="590.2" cy="208" r="6" fill="#ffb155"/>
+<text x="34" y="256" font-size="20" font-weight="600" fill="#f5f6ed">Amp A   /   Middle</text>
+<text x="368" y="256" font-size="20" font-weight="600" fill="#f5f6ed">49</text>
+<text x="678" y="256" font-size="23" font-weight="600" fill="#ffb155">51</text>
+<text x="838" y="256" font-size="21" font-weight="600" fill="#ffb155">+2</text>
+<path d="M455 249h161" stroke="#3e5056" stroke-width="6" stroke-linecap="round"/>
+<path d="M582.4 249h5.2" stroke="#ffb155" stroke-width="7" stroke-linecap="round"/>
+<circle cx="582.4" cy="249" r="6" fill="#f5f6ed"/>
+<circle cx="587.6" cy="249" r="6" fill="#ffb155"/>
+<text x="34" y="302" font-size="18" font-weight="600" fill="#a8b8bd">Fictional example    /    Human approval required    /    Hardware transfer unverified</text>
+</g>
+</svg>
